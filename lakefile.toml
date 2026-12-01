@@ -9,17 +9,17 @@ leanOptions = [
 [[require]]
 name = "HexRowReduceTheory"
 git = "https://github.com/leanprover/hex-row-reduce-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexGramSchmidtTheory"
 git = "https://github.com/leanprover/hex-gram-schmidt-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexLLL"
 git = "https://github.com/leanprover/hex-lll.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "mathlib"
